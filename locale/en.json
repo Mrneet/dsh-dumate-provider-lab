@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DuMate model connector",
+    "description": "Connects DSH to the locally signed-in DuMate desktop seat. Choose which models are shown, refresh the available models and view capability states. Supports images, reasoning levels, streaming text and tool calls."
+  }
+}

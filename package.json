@@ -1,0 +1,41 @@
+{
+  "name": "dsh-dumate-provider-lab",
+  "version": "0.4.0",
+  "description": "Connect DeepSeek Harness to a locally signed-in DuMate desktop seat: model visibility settings, images, reasoning levels, streaming and tool calls.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["dsh-plugin", "deepseek-harness", "dumate", "model-provider"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mrneet/dsh-dumate-provider-lab.git"
+  },
+  "homepage": "https://github.com/Mrneet/dsh-dumate-provider-lab#readme",
+  "bugs": {
+    "url": "https://github.com/Mrneet/dsh-dumate-provider-lab/issues"
+  },
+  "engines": { "dsh": "0.4.0-rc.1" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": ["index.js", "client.js", "lib", "cordis.patch.yml", "locale/*.json", "README.md", "LICENSE", "THIRD_PARTY_NOTICES.md"],
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": "0.4.0-rc.1",
+    "@deepseek-ai/schemastery": ">=3.19.0 <4.0.0"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}
