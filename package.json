@@ -4,6 +4,7 @@
   "description": "Connect DeepSeek Harness to a locally signed-in DuMate desktop seat: model visibility settings, images, reasoning levels, streaming and tool calls.",
   "type": "module",
   "license": "MIT",
+  "author": "Mrneet",
   "keywords": ["dsh-plugin", "deepseek-harness", "dumate", "model-provider"],
   "repository": {
     "type": "git",
